@@ -1,6 +1,11 @@
 #Editor#
 
-Escape - Hide the editor
-Page Up - Previous editor
-Page Down - Next editor
-Enter - Save
+Escape = Hide the editor  
+Page Up = Previous editor  
+Page Down = Next editor  
+Enter + Shift = Save  
+
+##Upcoming##
+Enter + Shift + alt or command/Ctrl = Copy from original and save
+
+##Ideas##
