@@ -9,3 +9,6 @@ Enter + Shift = Save
 Enter + Shift + alt or command/Ctrl = Copy from original and save
 
 ##Ideas##
+
+Cmd/Ctrl + '+' = Approve and go next
+Cmd/Ctrl + '-' = Reject and go next
