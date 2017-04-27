@@ -6,7 +6,7 @@ Page Down = Next editor
 Enter + Shift = Save  
 
 ##Upcoming##
-Enter + Shift + alt or command/Ctrl = Copy from original and save
+Enter + Shift + Alt or Command/Ctrl = Copy from original and save
 
 ##Ideas##
 
@@ -17,3 +17,5 @@ Cmd/Ctrl + '↓' = Next editor (for laptops)
 Cmd/Ctrl + 'u' = Filter untranslated  
 Cmd/Ctrl + 'a' = Filter all  
 Cmd/Ctrl + 'w' = Filter waiting approval  
+
+Cmd/Ctrl + Shift + 'c' = Copy from original for edit
